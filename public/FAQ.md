@@ -5,7 +5,7 @@ Canonical portfolio: https://www.marksiazon.dev · GitHub profile index: https:/
 Entity @id: https://www.marksiazon.dev/#mark-siazon
 FAQ schema: https://github.com/Iron-Mark/Iron-Mark/blob/main/public/schema/faq.jsonld
 
-Portfolio FAQ routes: [contact#faq](https://www.marksiazon.dev/contact#faq) · [recruiter](https://www.marksiazon.dev/recruiter) · [proof](https://www.marksiazon.dev/proof)
+Portfolio FAQ routes: [recruiter#recruiter-faq](https://www.marksiazon.dev/recruiter#recruiter-faq) · [recruiter](https://www.marksiazon.dev/recruiter) · [proof](https://www.marksiazon.dev/proof)
 
 ---
 

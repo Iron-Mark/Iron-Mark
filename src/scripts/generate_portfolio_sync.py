@@ -103,7 +103,7 @@ def render_llms_snippet(data: dict[str, Any]) -> str:
         "# Paste into marksiazon.dev llms.txt\n\n"
         "Generated from `llms-index.json`. Append under `## Source and index files` "
         "or create `## GitHub profile index`.\n\n"
-        "Also add links from `/recruiter` and `/contact#faq` to the GitHub FAQ.\n\n"
+        "Also add links from `/recruiter#recruiter-faq` to the GitHub FAQ.\n\n"
         "```markdown\n"
         "## GitHub profile index (Iron-Mark/Iron-Mark)\n\n"
         "Cross-linked source index for the GitHub profile README repo. "
