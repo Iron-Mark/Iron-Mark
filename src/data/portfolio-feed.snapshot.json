@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T15:52:23.073623+00:00",
+  "fetchedAt": "2026-12-07T20:01:37.794185+00:00",
   "feed": {
     "entity": {
       "name": "Mark Siazon",
@@ -67,14 +67,14 @@
           "Product Design"
         ],
         "stack": [
+          "LangChain",
+          "MCP",
+          "Vercel AI SDK",
+          "Upstash Redis",
           "Next.js",
           "React",
           "TypeScript",
           "Tailwind CSS",
-          "Vercel AI SDK",
-          "LangChain",
-          "MCP",
-          "Upstash Redis",
           "Framer Motion",
           "v0",
           "Google Vision",
@@ -125,12 +125,12 @@
           "Trust UX"
         ],
         "stack": [
-          "Next.js",
-          "React",
-          "TypeScript",
           "Soroban",
           "Freighter",
           "Stellar Testnet",
+          "Next.js",
+          "React",
+          "TypeScript",
           "Tailwind CSS",
           "Vercel"
         ],
@@ -239,14 +239,14 @@
           "Client Work"
         ],
         "stack": [
+          "Cloudflare",
+          "GA4",
+          "Schema.org",
+          "Vercel",
           "Next.js",
           "React",
           "TypeScript",
-          "Tailwind CSS",
-          "Vercel",
-          "GA4",
-          "Schema.org",
-          "Cloudflare"
+          "Tailwind CSS"
         ],
         "canonicalUrl": "https://www.marksiazon.dev/projects/good-to-live",
         "links": [
@@ -940,7 +940,7 @@
       },
       {
         "slug": "automata-acsad-gallery",
-        "title": "ACSAD Gallery",
+        "title": "Data Structures & Algorithm Case Studies",
         "summary": "Solo section gallery of III-ACSAD AUTOMATA websites for S.Y. 2024–2025 under Prof. Lester Diampoc. Mark compiled and maintained the card index; each card names the classmates who built that site.",
         "role": "Web Developer & Maintainer",
         "timeframe": "S.Y. 2024–2025",
@@ -1158,7 +1158,7 @@
       {
         "id": "recruiter-first-message",
         "question": "What should I include in a first message?",
-        "answer": "Share the role or project context, timeline, work you want reviewed, and the next decision you need to make.",
+        "answer": "For a hiring message, name the role and how the portfolio fits product design, frontend implementation, or a hybrid IC seat. For a client message, say whether you need a website, product MVP, launch support, or UX cleanup, or if this is a hackathon, AI workflow, Web3 app, mobile UX, or research-backed prototype. Share the role or project context, timeline, work you want reviewed, and the next decision you need to make.",
         "audiences": [
           "recruiter"
         ]
@@ -1166,7 +1166,7 @@
       {
         "id": "recruiter-tech-stack",
         "question": "What is Mark Siazon's tech stack?",
-        "answer": "Design: UI & UX (Figma, Framer, Miro, Notion, Webflow, Storybook, Penpot, Sketch, Hotjar); Creative & multimedia (Canva, Procreate, Photoshop, Illustrator, Premiere Pro, CapCut, OBS Studio, Audacity, Spline); CSS & design libraries (Tailwind CSS, Bootstrap, Sass, BEM, shadcn/ui, MUI, Ant Design, daisyUI). Development: Web (HTML5, CSS3, JavaScript, TypeScript, Vite, TanStack, Java, PHP, jQuery, React, Next.js, Astro, Svelte, Qwik); Mobile (Android Studio, Kotlin, Wear OS, Flutter, Dart, Capacitor, React Native, Expo); Backend & APIs (Node.js, Express, Fastify, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Supabase); Web3 (Solidity, Hardhat, Move, Morph, Celo, Stellar, Soroban, Freighter, MiniPay, MetaMask); Deploy & infrastructure (Git, GitHub Actions, Docker, Vercel, Netlify, Railway, Cloudflare, Appwrite, AWS); Game dev (Unity, C#, Visual Studio, Blender, Aseprite, Godot, RPG Maker, Phaser, Three.js). Specialties: AI (Python, PyTorch, Hugging Face, LangChain, Groq, Vercel AI SDK, GCP, AWS Bedrock, Azure AI Foundry); AI-assisted workflow (ChatGPT, Claude, Gemini, Deepseek, Perplexity, Grok, Qwen, Lovable, Replit, Codex, Claude Code, Antigravity, Cursor, v0, GitHub Copilot, Qwen Code, Kiro, OpenCode); SEO (GA4, Google Search Console, Bing Webmaster, Lighthouse, IndexNow, Vercel Analytics, llms.txt, MCP, Schema.org).",
+        "answer": "Design: UI & UX (Figma, Framer, Miro, Notion, Webflow, Storybook, Penpot, Sketch, Hotjar); Creative & multimedia (Canva, Procreate, Photoshop, Illustrator, Premiere Pro, CapCut, OBS Studio, Audacity, Spline); CSS & design libraries (Tailwind CSS, Bootstrap, Sass, BEM, shadcn/ui, MUI, Ant Design, daisyUI). Development: Web (HTML5, CSS3, JavaScript, TypeScript, Vite, TanStack, Java, PHP, jQuery, React, Next.js, Astro, Svelte, Qwik); Mobile (Android Studio, Kotlin, Wear OS, Flutter, Dart, Capacitor, React Native, Expo); Backend & APIs (Node.js, Express, Fastify, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Supabase); Web3 (Solidity, Hardhat, Move, Morph, Celo, Stellar, Soroban, Freighter, MiniPay, MetaMask); Deploy & infrastructure (Git, GitHub Actions, Docker, Vercel, Netlify, Railway, Cloudflare, Appwrite, AWS); Game dev (Unity, C#, Visual Studio, Blender, Aseprite, Godot, RPG Maker, Phaser, Three.js). Specialties: AI (Python, PyTorch, Hugging Face, LangChain, Groq, Vercel AI SDK, GCP, AWS Bedrock, Azure AI Foundry); AI-assisted workflow (ChatGPT, Claude, Gemini, Deepseek, Perplexity, Grok Build & Grok Bot, Qwen, Lovable, Replit, Codex, Claude Code, Antigravity, Cursor, v0, GitHub Copilot, Qwen Code, Kiro, OpenCode); SEO (GA4, Google Search Console, Bing Webmaster, Lighthouse, IndexNow, Vercel Analytics, llms.txt, MCP, Schema.org); Automation Workflow (n8n, Zapier, Chat bots).",
         "audiences": [
           "recruiter"
         ]
@@ -1182,7 +1182,7 @@
       {
         "id": "recruiter-review-first",
         "question": "Which projects should a recruiter review first?",
-        "answer": "Review these six first: HireProof (AI trust and safety product design) at https://www.marksiazon.dev/projects/hireproof; Stellaroid Earn (Web3 credential review and trust UX) at https://www.marksiazon.dev/projects/stellaroid-earn; ResQLink (Multi-award winning thesis project) at https://www.marksiazon.dev/projects/resqlink; Good To Live Podcast Website (Client web launch and SEO delivery) at https://www.marksiazon.dev/projects/good-to-live; PalengkePay (Fintech PWA contribution on mainnet and testnet Stellar rails) at https://www.marksiazon.dev/projects/palengkepay; GawainYah (MiniPay AI utility with payment guardrails) at https://www.marksiazon.dev/projects/gawainyah. They span AI trust, emergency tech, Web3 credentials, client web, and fintech.",
+        "answer": "Review these fourteen first: HireProof (AI trust and safety product design) at https://www.marksiazon.dev/projects/hireproof; Stellaroid Earn (Web3 credential review and trust UX) at https://www.marksiazon.dev/projects/stellaroid-earn; ResQLink (Multi-award winning thesis project) at https://www.marksiazon.dev/projects/resqlink; Good To Live Podcast Website (Client web launch and SEO delivery) at https://www.marksiazon.dev/projects/good-to-live; FlowFit (Wearable health app and sensor UX) at https://www.marksiazon.dev/projects/flowfit; Linaw AI (Adaptive reading and meaning-check product) at https://www.marksiazon.dev/projects/linaw; BaybayInscribe (Cultural education UI and AI learning) at https://www.marksiazon.dev/projects/baybayinscribe; Pulse (Mobile/Wear OS migration and build QA) at https://www.marksiazon.dev/projects/pulse; PalengkePay (Fintech PWA contribution on mainnet and testnet Stellar rails) at https://www.marksiazon.dev/projects/palengkepay; GawainYah (MiniPay AI utility with payment guardrails) at https://www.marksiazon.dev/projects/gawainyah; LexInsights (AI legal research and compliance workflow design) at https://www.marksiazon.dev/projects/lexinsights; Qwen UI Lab (AI-assisted frontend tooling and export workflow design) at https://www.marksiazon.dev/projects/qwen-ui-lab; Kopi Kount (Early team café web and Bootstrap layout) at https://www.marksiazon.dev/projects/kopi-kount; Calbeans Coffee (Team café web refresh and responsive UI) at https://www.marksiazon.dev/projects/calbeans-coffee. They span AI job-post review, notice clarification, disaster response, Stellar credentials and payments, podcast and coffee shop websites, wearable fitness and running, Baybayin learning, receipt scanning, legal research, and screenshot-to-React tooling.",
         "audiences": [
           "recruiter"
         ]
@@ -1525,7 +1525,7 @@
       },
       {
         "id": "project-automata-acsad-gallery-what",
-        "question": "What is ACSAD Gallery?",
+        "question": "What is Data Structures & Algorithm Case Studies?",
         "answer": "Solo section gallery of III-ACSAD AUTOMATA websites for S.Y. 2024–2025 under Prof. Lester Diampoc. Mark compiled and maintained the card index; each card names the classmates who built that site.",
         "audiences": [
           "project:automata-acsad-gallery"
@@ -1533,7 +1533,7 @@
       },
       {
         "id": "project-automata-acsad-gallery-role",
-        "question": "What was Mark Siazon's role on ACSAD Gallery?",
+        "question": "What was Mark Siazon's role on Data Structures & Algorithm Case Studies?",
         "answer": "Web Developer & Maintainer.",
         "audiences": [
           "project:automata-acsad-gallery"
@@ -1541,7 +1541,7 @@
       },
       {
         "id": "project-automata-acsad-gallery-scope",
-        "question": "Is ACSAD Gallery a flagship production product?",
+        "question": "Is Data Structures & Algorithm Case Studies a flagship production product?",
         "answer": "No. Mark compiled and maintained the section gallery. Each card names the classmates who built that site. This entry does not claim authorship of those sites.",
         "audiences": [
           "project:automata-acsad-gallery"
@@ -1945,7 +1945,7 @@
               "Gemini",
               "Deepseek",
               "Perplexity",
-              "Grok",
+              "Grok Build & Grok Bot",
               "Qwen",
               "Lovable",
               "Replit",
@@ -1972,6 +1972,14 @@
               "llms.txt",
               "MCP",
               "Schema.org"
+            ]
+          },
+          {
+            "label": "Automation Workflow",
+            "tools": [
+              "n8n",
+              "Zapier",
+              "Chat bots"
             ]
           }
         ]
@@ -2009,12 +2017,12 @@
         ]
       },
       {
-        "title": "Consistent Dean's Lister (8 of 8 sem.) and Cum Laude - BS Computer Science, UMak",
+        "title": "Consistent Dean's Lister (8 of 8 sem.) and Cum Laude - BS Computer Science, UMak",
         "tags": [
           "Academics",
           "Award"
         ],
-        "compactResult": "Cum Laude & Dean's Lister (8/8)"
+        "compactResult": "Cum Laude & Dean's Lister (8/8)"
       },
       {
         "title": "2nd Runner-up - Infotech Olympics, Android App Development (2024) with team GILAS Tech",
@@ -2057,6 +2065,13 @@
         "tags": [
           "Program",
           "Development"
+        ]
+      },
+      {
+        "title": "Speaker - From Idea to Interface (November 2026)",
+        "tags": [
+          "Speaking",
+          "Design"
         ]
       },
       {
