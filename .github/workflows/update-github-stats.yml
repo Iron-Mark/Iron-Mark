@@ -42,7 +42,7 @@ jobs:
           ref: dev
 
       - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         env:
           # Sum stars from the top ~100 repos only. Paginating every repository
           # blows GitHub's GraphQL node limit (RESOURCE_LIMITS_EXCEEDED) on large
@@ -72,7 +72,7 @@ jobs:
           fi
 
       - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: top-langs
           # Compact layout at card_width=320 (165px height to pair with stats card)

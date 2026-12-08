@@ -20,7 +20,7 @@ REQUIRED = [
     "github.com/Iron-Mark",
     "iron-mark.github.io",
     "FAQ & GitHub",
-    "contact#faq",
+    "recruiter#recruiter-faq",
     "#mark-siazon",
     "person.jsonld",
     "faq.jsonld",

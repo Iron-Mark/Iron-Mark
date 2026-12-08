@@ -12,7 +12,7 @@ FAQ schema: https://github.com/Iron-Mark/Iron-Mark/blob/main/public/schema/faq.j
 
 /* FAQ */
 GitHub FAQ (15+ Q&A): https://github.com/Iron-Mark/Iron-Mark/blob/main/public/FAQ.md
-Portfolio contact FAQ: https://www.marksiazon.dev/contact#faq
+Portfolio recruiter FAQ: https://www.marksiazon.dev/recruiter#recruiter-faq
 Answer snippets: llms-index.json -> aeo.answerSnippets
 
 /* TEAM */
