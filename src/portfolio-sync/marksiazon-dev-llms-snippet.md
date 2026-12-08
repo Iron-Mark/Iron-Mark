@@ -2,7 +2,7 @@
 
 Generated from `llms-index.json`. Append under `## Source and index files` or create `## GitHub profile index`.
 
-Also add links from `/recruiter` and `/contact#faq` to the GitHub FAQ.
+Also add links from `/recruiter#recruiter-faq` to the GitHub FAQ.
 
 ```markdown
 ## GitHub profile index (Iron-Mark/Iron-Mark)
