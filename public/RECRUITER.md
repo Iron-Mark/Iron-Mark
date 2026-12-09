@@ -1,6 +1,6 @@
 # Recruiter brief: Mark Siazon (@Iron-Mark)
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 **Live brief (canonical):** https://www.marksiazon.dev/recruiter  
 **Proof matrix:** https://www.marksiazon.dev/proof
 
@@ -79,7 +79,7 @@ Review these fourteen first: HireProof (AI trust and safety product design) at h
 | Kopi Kount | Front-end Developer & UI/UX Designer | Live static promo site on Vercel | https://www.marksiazon.dev/projects/kopi-kount |
 | Calbeans Coffee | Front-end Developer & UI/UX Designer | Live static promo on Vercel; PHP course stack on legacy repo | https://www.marksiazon.dev/projects/calbeans-coffee |
 | Heron's Nest | Front-end Developer & UI/UX Designer | Archived course team desktop app; public repo and v1.0 release as proof | https://www.marksiazon.dev/projects/herons-nest |
-| Automata Case Studies | Front-end Developer & UI/UX Designer | Live archived coursework on Vercel (Astro 7, CI) | https://www.marksiazon.dev/projects/automata-winxp |
+| Windows XP Inspired Automata Theory Case Studies | Front-end Developer & UI/UX Designer | Live archived coursework on Vercel (Astro 7, CI) | https://www.marksiazon.dev/projects/automata-winxp |
 | Data Structures & Algorithm Case Studies | Web Developer & Maintainer | Live archived coursework on Vercel | https://www.marksiazon.dev/projects/automata-acsad-gallery |
 | ELEC3 Cloud Portfolio | Solo Full-stack Developer & Cloud Portfolio Author | Live on GitHub Pages with GitHub Actions CI (Qwik SSG) | https://www.marksiazon.dev/projects/elec3-cloud-portfolio |
 | Frontend Mentor Lab | Solo Front-end Developer & UI/UX Designer | 21 FM challenges with public deploys; 20 published FM solutions; practice archive | https://www.marksiazon.dev/projects/frontend-mentor-lab |
