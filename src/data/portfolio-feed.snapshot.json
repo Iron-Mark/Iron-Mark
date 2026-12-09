@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T20:01:37.794185+00:00",
+  "fetchedAt": "2026-12-09T21:30:13.247560+00:00",
   "feed": {
     "entity": {
       "name": "Mark Siazon",
@@ -899,7 +899,7 @@
       },
       {
         "slug": "automata-winxp",
-        "title": "Automata Case Studies",
+        "title": "Windows XP Inspired Automata Theory Case Studies",
         "summary": "Team-built Windows XP desktop for AUTOMATA coursework, packaging seven sequence and algorithm case studies behind a nostalgic shell with start menu, desktop icons, and embedded generator windows.",
         "role": "Front-end Developer & UI/UX Designer",
         "timeframe": "May 2025",
@@ -1501,7 +1501,7 @@
       },
       {
         "id": "project-automata-winxp-what",
-        "question": "What is Automata Case Studies?",
+        "question": "What is Windows XP Inspired Automata Theory Case Studies?",
         "answer": "Team-built Windows XP desktop for AUTOMATA coursework, packaging seven sequence and algorithm case studies behind a nostalgic shell with start menu, desktop icons, and embedded generator windows.",
         "audiences": [
           "project:automata-winxp"
@@ -1509,7 +1509,7 @@
       },
       {
         "id": "project-automata-winxp-role",
-        "question": "What was Mark Siazon's role on Automata Case Studies?",
+        "question": "What was Mark Siazon's role on Windows XP Inspired Automata Theory Case Studies?",
         "answer": "Front-end Developer & UI/UX Designer.",
         "audiences": [
           "project:automata-winxp"
@@ -1517,7 +1517,7 @@
       },
       {
         "id": "project-automata-winxp-scope",
-        "question": "Is Automata Case Studies a flagship production product?",
+        "question": "Is Windows XP Inspired Automata Theory Case Studies a flagship production product?",
         "answer": "No. AUTOMATA coursework for III-ACSAD under Prof. Lester Diampoc. Authors on the live compilation: Baluyut, Siazon, and Villarosa.",
         "audiences": [
           "project:automata-winxp"
@@ -2037,7 +2037,8 @@
         "tags": [
           "Award",
           "Academics"
-        ]
+        ],
+        "compactResult": "Best Paper"
       },
       {
         "title": "13th ICT Research Congress: Best Presented Thesis Paper",
