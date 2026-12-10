@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T21:30:13.247560+00:00",
+  "fetchedAt": "2026-12-10T23:17:53.019474+00:00",
   "feed": {
     "entity": {
       "name": "Mark Siazon",
@@ -208,7 +208,12 @@
         "links": [
           {
             "label": "Live Site",
-            "href": "https://resqlink-ph.vercel.app/",
+            "href": "https://resqlink.org/",
+            "type": "live"
+          },
+          {
+            "label": "Web App",
+            "href": "https://app.resqlink.org/",
             "type": "live"
           },
           {
@@ -218,7 +223,7 @@
           }
         ],
         "proofCount": 0,
-        "lastVerified": "2026-09-13"
+        "lastVerified": "2026-12-09"
       },
       {
         "slug": "good-to-live",
@@ -258,6 +263,46 @@
         ],
         "proofCount": 0,
         "lastVerified": "2026-09-13"
+      },
+      {
+        "slug": "tech-star",
+        "title": "Tech Star Pembo",
+        "summary": "Client website for a Pembo electronics repair shop: a mobile-first presence, local discovery, and a short path from the page to a real inquiry.",
+        "role": "UI/UX Designer & Web Developer",
+        "timeframe": "Dec 2026",
+        "status": "Delivered client website",
+        "ownership": "Lead owner",
+        "builtBy": "solo",
+        "lenses": [
+          "client"
+        ],
+        "tags": [
+          "Client Work",
+          "Local Services",
+          "Electronics Repair"
+        ],
+        "stack": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Node.js",
+          "Vercel",
+          "Vercel Analytics",
+          "Vercel Speed Insights",
+          "Playwright",
+          "Google Maps",
+          "Schema.org"
+        ],
+        "canonicalUrl": "https://www.marksiazon.dev/projects/tech-star",
+        "links": [
+          {
+            "label": "Live Site",
+            "href": "https://techstarph.vercel.app/",
+            "type": "live"
+          }
+        ],
+        "proofCount": 0,
+        "lastVerified": "2026-12-10"
       },
       {
         "slug": "flowfit",
@@ -380,10 +425,10 @@
       {
         "slug": "baybayinscribe",
         "title": "BaybayInscribe",
-        "summary": "Baybayin learning and translation app, revived as a guest showcase with sample lessons, quizzes, sketching, and local character recognition.",
+        "summary": "Baybayin learning and translation app with lessons, quizzes, scanning, transliteration, sketching, and on-device character recognition.",
         "role": "Lead UI/UX and front-end developer",
-        "timeframe": "Aug 2024 – Jun 2025",
-        "status": "Academic team project",
+        "timeframe": "Aug 2024 – Aug 2025",
+        "status": "Live production app",
         "ownership": "Lead owner",
         "builtBy": "team",
         "lenses": [
@@ -409,13 +454,13 @@
         "canonicalUrl": "https://www.marksiazon.dev/projects/baybayinscribe",
         "links": [
           {
-            "label": "Guest showcase",
+            "label": "View the app",
             "href": "https://baybayinscribe.vercel.app",
             "type": "live"
           },
           {
             "label": "Repository",
-            "href": "https://github.com/UMak-Gilas-Tech/baybayinscribe-client",
+            "href": "https://github.com/Iron-Mark/Baybayinscribe-App",
             "type": "github"
           },
           {
@@ -425,7 +470,7 @@
           }
         ],
         "proofCount": 1,
-        "lastVerified": "2026-11-16"
+        "lastVerified": "2026-12-09"
       },
       {
         "slug": "kudlit",
@@ -1284,6 +1329,22 @@
         ]
       },
       {
+        "id": "project-tech-star-what",
+        "question": "What is Tech Star Pembo?",
+        "answer": "Client website for a Pembo electronics repair shop: a mobile-first presence, local discovery, and a short path from the page to a real inquiry.",
+        "audiences": [
+          "project:tech-star"
+        ]
+      },
+      {
+        "id": "project-tech-star-role",
+        "question": "What was Mark Siazon's role on Tech Star Pembo?",
+        "answer": "UI/UX Designer & Web Developer.",
+        "audiences": [
+          "project:tech-star"
+        ]
+      },
+      {
         "id": "project-flowfit-what",
         "question": "What is FlowFit?",
         "answer": "Wear OS and Android fitness app with heart-rate monitoring, IBI data, activity, sleep, nutrition, mood tracking, and Supabase sync.",
@@ -1318,7 +1379,7 @@
       {
         "id": "project-baybayinscribe-what",
         "question": "What is BaybayInscribe?",
-        "answer": "Baybayin learning and translation app, revived as a guest showcase with sample lessons, quizzes, sketching, and local character recognition.",
+        "answer": "Baybayin learning and translation app with lessons, quizzes, scanning, transliteration, sketching, and on-device character recognition.",
         "audiences": [
           "project:baybayinscribe"
         ]
