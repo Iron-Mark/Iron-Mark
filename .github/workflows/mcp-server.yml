@@ -15,6 +15,10 @@ on:
       - "src/scripts/test_mcp_*.py"
   workflow_dispatch:
 
+concurrency:
+  group: "${{ github.workflow }}-${{ github.ref }}"
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
