@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T02:25:24.630035+00:00",
+  "fetchedAt": "2026-12-18T13:09:57.834075+00:00",
   "feed": {
     "entity": {
       "name": "Mark Siazon",
@@ -1130,6 +1130,13 @@
       }
     ],
     "writing": [
+      {
+        "slug": "the-agent-framework",
+        "title": "The AGENT Framework: What to Build in an Agentic World (2027+)",
+        "summary": "Why general-purpose AI and MCP turn thin interfaces into commodities, what still builds durable value, and a five-dimension heuristic for choosing what to build next.",
+        "publishedAt": "2026-12-18",
+        "canonicalUrl": "https://www.marksiazon.dev/blogs/the-agent-framework"
+      },
       {
         "slug": "how-i-adapt-to-ai",
         "title": "From Figma to Full-Stack: How I Work With AI Tools",
