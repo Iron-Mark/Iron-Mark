@@ -40,8 +40,8 @@ No `Co-Authored-By:` lines for the agent, no "generated with" footers.
 `feature → dev → main`. `main` only accepts PRs from `dev` (or the
 `automation/*`, `imgbot`, `dependabot/*` branches) — enforced by
 `enforce-pr-flow`. Required checks on both branches: `validate`,
-`enforce-pr-flow`, `identity-guard`. `enforce_admins` is on, so an admin merge
-cannot bypass a check that has not reported.
+`enforce-pr-flow`, `identity-guard`. `enforce_admins` is on for `main`, so an
+admin merge cannot bypass a check that has not reported.
 
 Merge `dev` -> `main` promotions with a merge commit, never squash or rebase.
 The merge parent records that `main` contains the exact `dev` tip; squashing
@@ -50,11 +50,15 @@ refreshes conflict. Bot feature PRs into `dev` may still be squashed.
 
 ## Automation (runs unattended — do not "fix" it casually)
 
-| Workflow | Schedule | Does |
+| Workflow | Schedule / Trigger | Does |
 |---|---|---|
 | `update-github-stats.yml` | 06:00 UTC | Regenerates the four SVG stat cards, opens + auto-merges a PR into `dev` |
+| `bump-index-date.yml` | 06:30 UTC | Freshness dates across the discovery surfaces via `src/scripts/daily_freshness.py` |
 | `promote-automation-to-main.yml` | 12:00 UTC | Promotes `dev → main` when the diff is automation-owned only; otherwise promotes just the stat cards |
-| `bump-index-date.yml` | daily | Freshness dates across the discovery surfaces |
+| `link-qa-monthly.yml` | 1st @ 08:00 UTC | Runs `link_qa.py` and `check_portfolio_mirror.py`, managing a reusable alert issue |
+| `deploy-pages.yml` | push to `main` | Builds and deploys the `docs/` GitHub Pages mirror (`build` → `deploy` jobs) |
+
+Keep workflow actions SHA-pinned and preserve `concurrency` cancellation on PR/scheduled workflows.
 
 `src/scripts/check_promotion_scope.py` decides whether a promotion is safe.
 Its allowlist is deliberately **wider** than the crons' `git add` lines because
@@ -100,4 +104,4 @@ separate PyPI `fastmcp` package is third-party and is **not** the successor.
 - **CI fails on committed absolute local paths.** Never commit a
   `C:\Users\...` path.
 
-Last verified: 2026-11-20 (daily stats cards and index freshness automation green on `main`).
+Last verified: 2026-12-22 (unit tests passing; daily stats, freshness, promotion, and split Pages deploy workflows green on `main`).
