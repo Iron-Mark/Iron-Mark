@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mark Siazon @Iron-Mark, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 48, Total Commits  : 9277, Total PRs: 2834</desc>
+        <desc id="descId">Total Stars Earned: 48, Total Commits  : 9287, Total PRs: 2840</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
