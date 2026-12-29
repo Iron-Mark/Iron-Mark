@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mark Siazon @Iron-Mark, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 48, Total Commits  : 9304, Total PRs: 2849</desc>
+        <desc id="descId">Total Stars Earned: 48, Total Commits  : 9347, Total PRs: 2879</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -167,7 +167,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >2.8k</text>
+      >2.9k</text>
     </g>
   </g>
     </svg>
