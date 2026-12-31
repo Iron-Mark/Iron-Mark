@@ -120,7 +120,7 @@
           data-testid="lang-progress"
           x="149.88"
           y="0"
-          width="57.51"
+          width="57.36"
           height="8"
           fill="#3572A5"
         />
@@ -128,9 +128,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="207.39"
+          x="207.24"
           y="0"
-          width="36.29"
+          width="36.15"
           height="8"
           fill="#f1e05a"
         />
@@ -138,9 +138,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="243.67999999999998"
+          x="243.39000000000001"
           y="0"
-          width="12.69"
+          width="12.7"
           height="8"
           fill="#663399"
         />
@@ -148,9 +148,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="256.37"
+          x="256.09000000000003"
           y="0"
-          width="19.630000000000003"
+          width="19.939999999999998"
           height="8"
           fill="#012456"
         />
@@ -158,9 +158,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="266"
+          x="266.03000000000003"
           y="0"
-          width="13.99"
+          width="13.98"
           height="8"
           fill="#00B4AB"
         />
@@ -178,14 +178,14 @@
     <g class="stagger" >
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 21.30%
+        Python 21.24%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" >
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 13.44%
+        JavaScript 13.39%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
@@ -199,14 +199,14 @@
     <g class="stagger" >
       <circle cx="5" cy="6" r="5" fill="#012456" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PowerShell 3.57%
+        PowerShell 3.68%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" >
       <circle cx="5" cy="6" r="5" fill="#00B4AB" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart 1.48%
+        Dart 1.47%
       </text>
     </g>
   </g></g>
