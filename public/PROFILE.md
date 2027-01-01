@@ -1,6 +1,6 @@
 # Mark Siazon: Profile (plain markdown)
 
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 **Visual profile:** [README.md](../README.md) · **Portfolio:** https://www.marksiazon.dev
 
 ---
